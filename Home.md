@@ -1,1 +1,1 @@
-Welcome to the MinUI wiki!
+Welcome to the MinUI Next wiki!
