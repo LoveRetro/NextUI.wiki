@@ -1,0 +1,2 @@
+Just copy MinUI.zip (don't unzip this file, just copy as zip file) and the trimui folder from the base zip file you downloaded to the root of your SD Card to update / install. When you turn on your device it will say updating/installing and after it will be installed/updated :)
+Extra's can be copied optionally to your SD Card for extra emulators and tools.
