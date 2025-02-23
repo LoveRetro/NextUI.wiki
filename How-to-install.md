@@ -1,3 +1,4 @@
+## How to install
 Copy MinUI.zip (don't unzip this file, just copy as zip file) and the trimui folder from the base zip file you downloaded to the root of your SD Card to update / install.   
    
 So on your SD Card root you will have
