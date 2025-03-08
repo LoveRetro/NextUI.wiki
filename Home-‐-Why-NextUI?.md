@@ -33,3 +33,5 @@ Originally, I planned to submit my fixes back to MinUI as a pull request and mov
 But I figured—surely, other people would appreciate my fixes, right? So, I released my own fork of MinUI, just to share my improvements with others. To my surprise, the response was way bigger than I expected. People loved the game speed fix, and from there, I started thinking—if people appreciate this, what else can I improve? And that’s how my project was born. Over time, I kept adding fixes and improvements, and eventually, it became its own thing.
 
 And that’s how NextUI came to be!
+
+We're moving slightly away from the pure simplicity of MinUI, but the goal is to strike a balance—keeping the clean, minimal feel while still offering more features like other operating systems. The idea is to provide everything a user might need without being distracting, so the focus remains on gaming. Hope that makes sense haha. 
