@@ -41,4 +41,4 @@
 
 # Super awesome contributions thank you's!
 * [@frysee](https://github.com/frysee) for joining the team and contributing so much awesome work!
-[@Majirefy](https://github/Majirefy) for maintaining the wiki!
+* [@Majirefy](https://github/Majirefy) for maintaining the wiki!
