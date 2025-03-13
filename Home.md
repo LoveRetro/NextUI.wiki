@@ -8,7 +8,7 @@
 > For other devices(like Anbernic 35xx/34xx/ series, Miyoo Mini series and etc.), we recommend checking out [MinUI](https://github.com/shauninman/MinUI).
 
 > [!IMPORTANT]
-> Please always ensure you download from our [official release page](https://github.com/LoveRetro/NextUI/releases).
+> Please always ensure you download from our [**official release page**](https://github.com/LoveRetro/NextUI/releases).
 
 ***
 
