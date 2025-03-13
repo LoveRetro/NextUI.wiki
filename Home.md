@@ -41,3 +41,4 @@
 
 # Super awesome contributions thank you's!
 * [@frysee](https://github.com/frysee) for the super awesome game switcher PR. Truly love this feature, thank you so much for contributing it to this project!
+[@Majirefy](https://github/Majirefy) for maintaining the wiki!
