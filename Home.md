@@ -15,6 +15,7 @@
 # Features
 
 * Fixed both screen tearing and sync stutter problems of MinUI by rebuilding the emulator engine core
+* Game time tracker
 * Game switcher menu (Onion OS style) by [@frysee](https://github.com/frysee)
 * High audio quality, due to advanced resampling engine using [libsamplerate](https://github.com/libsndfile/libsamplerate) (with quality/performance setting per emulator)
 * Much lower latency (average 20ms, 1 frame of 60fps)
