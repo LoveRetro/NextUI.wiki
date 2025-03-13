@@ -1,3 +1,11 @@
+NextUi is rapid evolving. There are tons of new features added while keeping original simplicity and minimalist.
+
+Feel free to submit issues for bugs, improvement suggestions and new ideas! NextUI cannot be better without help of the community!
+
+> [!NOTE]
+> * Please do read wiki before asking "why" or "how-to", maybe the solution is already waiting for you there!
+> * Before opening a new issue, please search for existing issues first.
+
 - [ ] Built-in overlays
 
 - [ ] Pal rom mode
