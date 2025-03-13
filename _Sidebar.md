@@ -9,3 +9,11 @@
 * [Why NextUI?](https://github.com/LoveRetro/NextUI/wiki/Why-NextUI%3F)
 
 * [Roadmap](https://github.com/LoveRetro/NextUI/wiki/Roadmap)
+
+# [Installation](https://github.com/LoveRetro/NextUI/wiki/Installation)
+
+* [Preparation](https://github.com/LoveRetro/NextUI/wiki/Installation#preparation)
+
+* [Download](https://github.com/LoveRetro/NextUI/wiki/Installation#download)
+
+* [Installation / Update](https://github.com/LoveRetro/NextUI/wiki/Installation#installation--update)
