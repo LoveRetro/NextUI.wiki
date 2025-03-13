@@ -17,3 +17,5 @@
 * [Download](https://github.com/LoveRetro/NextUI/wiki/Installation#download)
 
 * [Installation / Update](https://github.com/LoveRetro/NextUI/wiki/Installation#installation--update)
+
+# [Adding Content](https://github.com/LoveRetro/NextUI/wiki/Adding-Content)
