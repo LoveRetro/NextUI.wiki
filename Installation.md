@@ -35,6 +35,26 @@ Download the latest NextUI from [**release page**](https://github.com/LoveRetro/
 
 * For extra emulators and tools, please download the **extra** zip file along with **base** zip file(you need **both** of them).
 
+## Supported Systems
+### Base
+* Game Boy
+* Game Boy Color
+* Game Boy Advance
+* Nintendo Entertainment System
+* Super Nintendo Entertainment System
+* Sega Genesis
+* PlayStation
+### Extra
+* Neo Geo Pocket(and Color)
+* Pico-8
+* Pokémon mini
+* Sega Game Gear
+* Sega Master System
+* Super Game Boy
+* TurboGrafx-16(and TurboGrafx-CD)
+* Virtual Boy
+* Arcade(CPS, MAME, etc)
+
 > [!NOTE]
 > The two zip file will be merged into one for easy setup in the future. It's on our roadmap!
 
@@ -42,7 +62,14 @@ Download the latest NextUI from [**release page**](https://github.com/LoveRetro/
 
 NextUI is distributed as `*.zip` files.
 
+## Base Zip File Installation
+
 1. Unzip the **base** zip file to a destination folder of your choosing.
 2. Copy `MinUI.zip`(don't unzip this file, just copy as zip file) and the `trimui` folder from the **base** folder you just unzipped to the root of your SD Card to update / install. On the root of the SD card, there should have `MinUI.zip` file and `trimui` folder.
 3. Power on the Brick and you should be greeted with a screen that NextUI is being installed. Be patient. The Brick may turn off after installation, so mmanually turn it on after installation.
 4. Welcome to the new world of NextUI!
+
+## Extra Zip File Installation
+
+The **extra** zip file is inheritaged from MinUI's project, with more emulators and tools.
+
