@@ -1,2 +1,2 @@
-# [Welcome](https://github.com/LoveRetro/NextUI/wiki/Welcome)
-[What's NextUI?](https://github.com/LoveRetro/NextUI/wiki/Welcome#whats-nextui)
+# [Home](https://github.com/LoveRetro/NextUI/wiki)
+[What's NextUI?](https://github.com/LoveRetro/NextUI/wiki/home#whats-nextui)
