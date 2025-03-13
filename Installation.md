@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> As NextUI is built on top of stock firmware, please upgrade to the latest.<br/>For TrimUI deveices, please checkout its [**official repositories**](https://github.com/trimui).
+> Since now NextUI supposes to support TrimUI Brick and TrimUI Smart Pro, these steps are based on these devices with stock OS. As NextUI is built on top of stock firmware, please upgrade to the latest.<br/>For TrimUI deveices, please checkout its [**official repositories**](https://github.com/trimui).
 
 # Preparation
 
@@ -53,4 +53,7 @@ NextUI is distributed as `*.zip` files.
 
 The **extra** zip file is inheritaged from MinUI's project, with more emulators and tools.
 
-# TBD
+After successfully installed the **base** zip file, remove the SD card from the Brick and insert it into your computer. Unzip the **extra** zip file to a destination folder of your choosing. Copy everything (except `README.txt` file) to the root of the SD card. You may get prompted to merge similar folders, just click yes if that happens.
+
+> [!NOTE]
+> As the **extra** zip file is maintained by MinUI, in the future we will keep a single for all supported systems. We are now busy adding essential cool features and many code clean-up. Stay tunned! 
