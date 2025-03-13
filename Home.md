@@ -35,6 +35,26 @@
 * Next font supports CJK for JP/CN etc rom names
 * Lot of other smaller fixes and optimizations
 
+## Supported Systems
+### Base
+* Game Boy
+* Game Boy Color
+* Game Boy Advance
+* Nintendo Entertainment System
+* Super Nintendo Entertainment System
+* Sega Genesis
+* PlayStation
+### Extra
+* Neo Geo Pocket(and Color)
+* Pico-8
+* Pokémon mini
+* Sega Game Gear
+* Sega Master System
+* Super Game Boy
+* TurboGrafx-16(and TurboGrafx-CD)
+* Virtual Boy
+* Arcade(CPS, MAME, etc)
+
 ## Current supported devices:
 * Trimui Brick(Firmware version: 1.0.6 - 20241215)
 * Trimui Smart Pro(Firmware version: 1.0.4 hotfix - 20240413)
