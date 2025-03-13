@@ -35,26 +35,6 @@ Download the latest NextUI from [**release page**](https://github.com/LoveRetro/
 
 * For extra emulators and tools, please download the **extra** zip file along with **base** zip file(you need **both** of them).
 
-## Supported Systems
-### Base
-* Game Boy
-* Game Boy Color
-* Game Boy Advance
-* Nintendo Entertainment System
-* Super Nintendo Entertainment System
-* Sega Genesis
-* PlayStation
-### Extra
-* Neo Geo Pocket(and Color)
-* Pico-8
-* Pokémon mini
-* Sega Game Gear
-* Sega Master System
-* Super Game Boy
-* TurboGrafx-16(and TurboGrafx-CD)
-* Virtual Boy
-* Arcade(CPS, MAME, etc)
-
 > [!NOTE]
 > The two zip file will be merged into one for easy setup in the future. It's on our roadmap!
 
