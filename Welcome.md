@@ -33,3 +33,7 @@
 ## Current supported devices:
 * Trimui Brick(Firmware version: 1.0.6 - 20241215)
 * Trimui Smart Pro(Firmware version: 1.0.4 hotfix - 20240413)
+
+# Super awesome contributions thank you's!
+[@frysee](https://github.com/frysee) for the super awesome game switcher PR. Truly love this feature, thank you so much for contributing it to this project!
+
