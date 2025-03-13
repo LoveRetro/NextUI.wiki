@@ -36,7 +36,7 @@ Download the latest NextUI from [**release page**](https://github.com/LoveRetro/
 * For extra emulators and tools, please download the **extra** zip file along with **base** zip file(you need **both** of them).
 
 > [!NOTE]
-> The two zip file will be merge into one for easy setup in the future. It's on our roadmap!
+> The two zip file will be merged into one for easy setup in the future. It's on our roadmap!
 
 # Installation / Update
 
