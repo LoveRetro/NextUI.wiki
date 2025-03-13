@@ -1,3 +1,5 @@
+# What's NextUI?
+
 **NextUI** is a Custom Firmware (CFW) based on [MinUI](https://github.com/shauninman/MinUI) with a rebuild emulation engine and tons of added features for TrimUI Brick and Smart Pro(currently).
 
 > For other devices(like Anbernic 35xx/34xx/ series, Miyoo Mini series and etc.), we recommend checking out [MinUI](https://github.com/shauninman/MinUI).
