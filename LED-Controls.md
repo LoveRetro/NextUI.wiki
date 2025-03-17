@@ -28,7 +28,7 @@ The blink effect of LEDs. Options are:
 | Blink 2  | Quickly blink 2 times.  |
 | Linear  | Slowly increase the brightness and then fall back to off.  |
 | Breathe  | Slowly increase the brightness and slowly decrease the brightness(pulse).  |
-| Interval Breathe  | Slowly increase the brightness and slowly decrease the brightness, but has a little pause between pulses.  |
+| Interval Breathe  | Slowly increase the brightness and slowly decrease the brightness, giving a little pause between pulses.  |
 
 ## `Color`
 The color of LED(s). There are many options, just pick up your favorite!
