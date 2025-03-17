@@ -21,3 +21,7 @@
 # [Adding Content](https://github.com/LoveRetro/NextUI/wiki/Adding-Content)
 
 # [LED Control](https://github.com/LoveRetro/NextUI/wiki/LED-Controls)
+
+* [LED Controll App](https://github.com/LoveRetro/NextUI/wiki/LED-Controls#led-control-app)
+
+* [Ambient Mode](https://github.com/LoveRetro/NextUI/wiki/LED-Controls#ambient-mode)
