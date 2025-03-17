@@ -19,3 +19,5 @@
 * [Installation / Update](https://github.com/LoveRetro/NextUI/wiki/Installation#installation--update)
 
 # [Adding Content](https://github.com/LoveRetro/NextUI/wiki/Adding-Content)
+
+# [LED Control](https://github.com/LoveRetro/NextUI/wiki/LED-Controls)
