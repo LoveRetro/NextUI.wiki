@@ -17,6 +17,7 @@ Select which LED to be set. Options are:
 * F2
 * Top Bar
 * L&R Triggers
+
 You can iterate these LEDs with pressing L&R triggers.
 
 ## `Effect`
