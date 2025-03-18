@@ -47,4 +47,4 @@ NextUI introduces ambient lights for in-game experience. It makes your LEDs chan
 
 To turn ambient mode on, just in game, press `Menu` button, select `Options`, then select `Frontend`. You will see `Ambient mode`(default: _off_). You can select which LED(s) to use for ambient mode, or you can make all LEDs use ambient mode by selecting _All_.
 
-The brightness of ambient mode is same as the `Brightness` you set in `LED Control`.
+The brightness of ambient mode is set to **maximum** because we find it only work correctly when LEDs are set to full brightness. The LED controllers is a little crappy and sometimes anything lower than 80% or so, it happens to give wrong color. Maybe the future stock firmware from TrimUI will fix that, who knows!
