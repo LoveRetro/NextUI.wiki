@@ -20,6 +20,12 @@
 
 # [Adding Content](https://github.com/LoveRetro/NextUI/wiki/Adding-Content)
 
+* [Adding ROMs](https://github.com/LoveRetro/NextUI/wiki/Adding-Content#adding-roms)
+
+* [Adding BIOS](https://github.com/LoveRetro/NextUI/wiki/Adding-Content#adding-bios)
+
+* [Adding BoxArt](https://github.com/LoveRetro/NextUI/wiki/Adding-Content#adding-boxart)
+
 # [LED Control](https://github.com/LoveRetro/NextUI/wiki/LED-Controls)
 
 * [LED Control App](https://github.com/LoveRetro/NextUI/wiki/LED-Controls#led-control-app)
