@@ -8,9 +8,9 @@ When one or more folder share the same display name (eg. "Game Boy Advance (GBA)
 
 To streamline launching multi-file disc-based games with MinUI place your bin/cue (and/or iso/wav files) in a folder with the same name as the cue file. MinUI will automatically launch the cue file instead of navigating into the folder when selected, eg. 
 
-`  Harmful Park (English v1.0)/`
-    `Harmful Park (English v1.0).bin`
-    `Harmful Park (English v1.0).cue`
+`  Harmful Park (English v1.0)/
+    Harmful Park (English v1.0).bin
+    Harmful Park (English v1.0).cue`
 
 For multi-disc games, put all the files for all the discs in a single folder. Then create an m3u file in that folder (just a text file containing the relative path to each disc's cue file on a separate line) with the same name as the folder. Instead of showing the entire messy contents of the folder, MinUI will launch the appropriate cue file, eg. For a "Policenauts" folder structured like this:
 
