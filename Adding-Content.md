@@ -87,12 +87,40 @@ Put an image in PNG format with the exact same name as the ROM file.
 
 For example:
 
-```
-  ROM: game.7z
-  Media: game.png
-```
+
+ ```
+ SD_CARD
+ ├─ .media/
+ │  ├─ Collections.png
+ │  ├─ Recently Played.png
+ ├─ Collections/
+ │  ├─ Collection_1.png
+ │  ├─ Collection_2.png
+ ├─ Roms/
+ │  ├─ .media/
+ │  │  ├─ GBA.png
+ │  │  ├─ SFC.png
+ │  │  ├─ Custom Emulator Name (GBC).png
+ │  │  ├─ etc...
+ ├─ Tools/
+ │  ├─ .media/
+ │  │  ├─ tg5040.png
+ ```
 
 NextUI will automatically scale or resize the media file.
+
+
+# RetroArch compatible SRM Saves
+
+By default, NextUI uses the same ROM save format as MinUI: `filename.ext.sav`
+
+If you need your saves to be compatible with RetroArch (e.g., `filename.srm`), create an empty file named `use_srm_saves` and place it in the following directory: `.userdata/shared/`
+
+**Example:** `.userdata/shared/use_srm_saves`
+
+This will enable SRM save format for RetroArch compatibility.
+
+**⚠ Warning**: This does not rename or convert existing save files. You will need to manually rename or migrate your old saves if necessary.
 
 # Adding Additional Emulators
 
