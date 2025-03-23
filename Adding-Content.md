@@ -88,24 +88,25 @@ Put an image in PNG format with the exact same name as the ROM file.
 For example:
 
 
- ```
- SD_CARD
- ├─ .media/
- │  ├─ Collections.png
- │  ├─ Recently Played.png
- ├─ Collections/
- │  ├─ Collection_1.png
- │  ├─ Collection_2.png
- ├─ Roms/
- │  ├─ .media/
- │  │  ├─ GBA.png
- │  │  ├─ SFC.png
- │  │  ├─ Custom Emulator Name (GBC).png
- │  │  ├─ etc...
- ├─ Tools/
- │  ├─ .media/
- │  │  ├─ tg5040.png
- ```
+```
+SD_CARD
+├─ .media/
+│  ├─ Collections.png
+│  ├─ Recently Played.png
+├─ Collections/
+│  ├─ .media/
+│  │  ├─ Collection 1.png
+│  │  ├─ Collection 2.png
+├─ Roms/
+│  ├─ .media/
+│  │  ├─ GBA.png
+│  │  ├─ SFC.png
+│  │  ├─ Custom Emulator Name (GBC).png
+│  │  ├─ etc...
+├─ Tools/
+│  ├─ .media/
+│  │  ├─ tg5040.png
+```
 
 NextUI will automatically scale or resize the media file.
 
