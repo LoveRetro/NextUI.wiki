@@ -11,7 +11,7 @@ On home screen, select `Tools`, then select `LedControl`.
 
 The settings of LEDs is mainly 6 options:
 
-## `LED` Selection
+## LED Selection
 Select which LED to be set. Options are:
 * F1
 * F2
@@ -20,7 +20,7 @@ Select which LED to be set. Options are:
 
 You can iterate these LEDs with pressing L&R triggers.
 
-## `Effect`
+## Effect
 The blink effect of LEDs. Options are:
 | Effect Name  | Description |
 | ------------- | ------------- |
@@ -31,16 +31,16 @@ The blink effect of LEDs. Options are:
 | Breathe  | Slowly increase the brightness and slowly decrease the brightness(pulse).  |
 | Interval Breathe  | Slowly increase the brightness and slowly decrease the brightness, giving a little pause between pulses.  |
 
-## `Color`
+## Color
 The color of LED(s). There are many options, just pick up your favorite!
 
-## `Speed`
+## Speed
 The speed of each time pulse in millisecond(ms).
 
-## `Brightness`
+## Brightness
 The brightness of LED(s). Set to _0_ if you want to totally light off selected LED(s).
 
-## `Info brightness`
+## Info brightness
 The brightness of LED(s) when some information comes, like low power reminder, or the device will turn off. Set to _0_ if you want to totally light off selected LED(s).
 
 # Ambient Mode
