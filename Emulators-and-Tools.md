@@ -30,3 +30,17 @@ NextUI comes packaged with the following emulator cores and tools.
 
 
 # Tools
+
+## Battery Usage
+
+## Bootlogo Changer
+
+## Clock
+
+## Files
+
+## Game Tracker
+
+## LedControl
+
+## Settings
