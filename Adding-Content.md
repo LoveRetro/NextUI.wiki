@@ -79,6 +79,12 @@ Bios file names are case-sensitive:
   SGB: sgb.bios
 ```
 
+# Adding Cheats
+
+Cheats use RetroArch .cht file format. Many cheat files are [here](https://github.com/libretro/libretro-database/tree/master/cht).
+
+Cheat file name needs to match ROM name, and go underneath the "Cheats" directory. For example, `/Cheats/GB/Super Mario Land (World).zip.cht`. When a cheat file is detected, it will show up in the "cheats" menu item ingame. Not all cheats work with all cores, may want to clean up files to just the cheats you want.
+
 # Adding BoxArt
 
 NextUI looks for accompanying media for each emulator under /Roms/[Emulator]/.media folder.
