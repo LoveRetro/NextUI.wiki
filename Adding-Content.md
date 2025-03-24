@@ -1,12 +1,12 @@
 # Adding ROMS
 
-NextUI automatically creates a "Roms" folder at the SD card root, containing folders for each console MinUI currently supports. You can rename these folders but you must keep the uppercase tag name in parentheses in order to retain the mapping to the correct emulator (eg. "Nintendo Entertainment System (FC)" could be renamed to "Nintendo (FC)", "NES (FC)", or "Famicom (FC)"). 
+NextUI automatically creates a "Roms" folder at the SD card root, containing folders for each console NextUI currently supports. You can rename these folders but you must keep the uppercase tag name in parentheses in order to retain the mapping to the correct emulator (eg. "Nintendo Entertainment System (FC)" could be renamed to "Nintendo (FC)", "NES (FC)", or "Famicom (FC)"). 
 
 When one or more folder share the same display name (eg. "Game Boy Advance (GBA)" and "Game Boy Advance (MGBA)") they will be combined into a single menu item containing the roms from both folders (continuing the previous example, "Game Boy Advance"). This allows opening specific roms with an alternate pak.
 
 ## Disc-based games
 
-To streamline launching multi-file disc-based games with MinUI place your bin/cue (and/or iso/wav files) in a folder with the same name as the cue file. MinUI will automatically launch the cue file instead of navigating into the folder when selected, eg. 
+To streamline launching multi-file disc-based games with NextUI place your bin/cue (and/or iso/wav files) in a folder with the same name as the cue file. NextUI will automatically launch the cue file instead of navigating into the folder when selected, eg. 
 
 ```
   Harmful Park (English v1.0)/
@@ -15,7 +15,7 @@ To streamline launching multi-file disc-based games with MinUI place your bin/cu
 ```
 
 
-For multi-disc games, put all the files for all the discs in a single folder. Then create an m3u file in that folder (just a text file containing the relative path to each disc's cue file on a separate line) with the same name as the folder. Instead of showing the entire messy contents of the folder, MinUI will launch the appropriate cue file, eg. For a "Policenauts" folder structured like this:
+For multi-disc games, put all the files for all the discs in a single folder. Then create an m3u file in that folder (just a text file containing the relative path to each disc's cue file on a separate line) with the same name as the folder. Instead of showing the entire messy contents of the folder, NextUI will launch the appropriate cue file, eg. For a "Policenauts" folder structured like this:
 
 ```
   Policenauts (English v1.0)/
@@ -35,7 +35,7 @@ The m3u file would contain just:
 
 When a multi-disc game is detected the in-game menu's Continue item will also show the current disc. Press left or right to switch between discs.
 
-MinUI also supports chd files and official pbp files (multi-disc pbp files larger than 2GB are not supported). Regardless of the multi-disc file format used, every disc of the same game share the same memory card and save state slots.
+NextUI also supports chd files and official pbp files (multi-disc pbp files larger than 2GB are not supported). Regardless of the multi-disc file format used, every disc of the same game share the same memory card and save state slots.
 
 ## Collections
 
@@ -50,7 +50,7 @@ A collection is just a text file containing an ordered list of full paths to rom
 
 ## Display names
 
-Certain (unsupported arcade) cores require roms to use arcane file names. You can override the display name used throughout MinUI by creating a map.txt in the same folder as the files you want to rename. One line per file, `rom.ext` followed by a single tab followed by `Display Name`. You can hide a file by adding a `.` at the beginning of the display name. eg.
+Certain (unsupported arcade) cores require roms to use arcane file names. You can override the display name used throughout NextUI by creating a map.txt in the same folder as the files you want to rename. One line per file, `rom.ext` followed by a single tab followed by `Display Name`. You can hide a file by adding a `.` at the beginning of the display name. eg.
 	
 ```
   neogeo.zip	.Neo Geo Bios
@@ -83,7 +83,19 @@ Bios file names are case-sensitive:
 
 NextUI looks for accompanying media for each emulator under /Roms/<Emulator>/.media folder.
 Create the .media folder if not already present.
-Put an image in PNG format with the exact same name as the ROM file.
+Put an image in PNG format with the exact same name as the ROM file.  
+NextUI will automatically scale or resize the media file.
+
+For example:
+
+```
+ROM: /Roms/Console/game.zip
+Media: /Roms/Console/.media/game.png
+```
+
+# Adding Console Icons
+
+Similarly, create .media under the appropriate folders to create icons for Console, Collection, Tools and other menu items.
 
 For example:
 
@@ -107,13 +119,3 @@ SD_CARD
 │  ├─ .media/
 │  │  ├─ tg5040.png
 ```
-
-NextUI will automatically scale or resize the media file.
-
-# Adding Additional Emulators
-
-TBA
-
-# Adding Tools
-
-TBA
