@@ -81,7 +81,7 @@ Bios file names are case-sensitive:
 
 # Adding BoxArt
 
-NextUI looks for accompanying media for each emulator under /Roms/<Emulator>/.media folder.
+NextUI looks for accompanying media for each emulator under /Roms/[Emulator]/.media folder.
 Create the .media folder if not already present.
 Put an image in PNG format with the exact same name as the ROM file.  
 NextUI will automatically scale or resize the media file.
@@ -89,13 +89,13 @@ NextUI will automatically scale or resize the media file.
 For example:
 
 ```
-ROM: /Roms/Console/game.zip
-Media: /Roms/Console/.media/game.png
+ROM: /Roms/Emulator/game.zip
+Media: /Roms/Emulator/.media/game.png
 ```
 
-# Adding Console Icons
+# Adding Emulator Icons
 
-Similarly, create .media under the appropriate folders to create icons for Console, Collection, Tools and other menu items.
+Similarly, create .media under the appropriate folders to create icons for Emulator, Collection, Tools and other menu items.
 
 For example:
 
