@@ -1,4 +1,4 @@
-## Usage
+# Usage
 
 I think most speaks for itself but here are some handy short instructions just in case.
 
