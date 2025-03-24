@@ -26,6 +26,8 @@
 
 * [Adding BoxArt](https://github.com/LoveRetro/NextUI/wiki/Adding-Content#adding-boxart)
 
+* [Adding Console Icons](https://github.com/LoveRetro/NextUI/wiki/Adding-Content#adding-console-icons)
+
 # [LED Control](https://github.com/LoveRetro/NextUI/wiki/LED-Controls)
 
 * [LED Control App](https://github.com/LoveRetro/NextUI/wiki/LED-Controls#led-control-app)
