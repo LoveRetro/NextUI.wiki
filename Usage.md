@@ -5,7 +5,7 @@ I think most speaks for itself but here are some handy short instructions just i
 ## Menu Navigation
 * Press `up` and `down` to scroll up and down the list one item at a time
 * Press `left` and `right` to scroll up and down the list one page at a time
-* Press `L1` and `R1` to jump to the game starting with the prevous/next letter of the alphabet
+* Press `L1` and `R1` to jump to the item starting with the prevous/next letter of the alphabet
 * Press `A` to open the current menu item
 * Press `B` to go back to the previous screen
 * Press `X` to open a game and load the previous save state (if available)
