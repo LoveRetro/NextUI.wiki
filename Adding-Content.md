@@ -47,10 +47,11 @@ A collection is just a text file containing an ordered list of full paths to rom
   /Roms/SNES (SFC)/Super Metroid.sfc
   /Roms/GBA/Metroid Fusion.gba
 ```
+If you disable all viable folders under 'Roms', the 'Collections' folders contents will populate the main screen instead of being nested in the 'Collections' folder in the UI. 
 
 ## Display names
 
-Certain (unsupported arcade) cores require roms to use arcane file names. You can override the display name used throughout NextUI by creating a map.txt in the same folder as the files you want to rename. One line per file, `rom.ext` followed by a single tab followed by `Display Name`. You can hide a file by adding a `.` at the beginning of the display name. eg.
+Certain (unsupported arcade) cores require roms to use arcane file names. You can override the display name used throughout NextUI by creating a map.txt in the same folder as the files you want to rename. One line per file, `rom.ext` followed by a single tab followed by `Display Name`. You can hide a file by adding a `.` at the beginning of the display name. eg. The 'Collections' folder needs its own map.txt file as well.
 	
 ```
   neogeo.zip	.Neo Geo Bios
