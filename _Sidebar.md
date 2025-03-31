@@ -26,6 +26,8 @@
 
 * [Adding BoxArt](https://github.com/LoveRetro/NextUI/wiki/Adding-Content#adding-boxart)
 
+* [Adding BoxArt](https://github.com/LoveRetro/NextUI/wiki/Adding-Content#adding-overlays)
+
 * [Adding Emulator Icons](https://github.com/LoveRetro/NextUI/wiki/Adding-Content#adding-emulator-icons)
 
 # [LED Control](https://github.com/LoveRetro/NextUI/wiki/LED-Controls)
