@@ -100,6 +100,28 @@ ROM: /Roms/Emulator/game.zip
 Media: /Roms/Emulator/.media/game.png
 ```
 
+# Adding Overlays
+
+NextUI looks for accompanying media for each emulator under the `/Overlays/[Emulator]` folder.
+In this folder you can add 5 overlay PNG files. Named overlay1.png to overlay5.png.
+
+For example:
+
+```
+/Overlays/GBA/overlay1.png
+/Overlays/GBA/overlay2.png
+/Overlays/GBA/overlay3.png
+/Overlays/GBA/overlay4.png
+/Overlays/GBA/overlay5.png
+/Overlays/SFC/overlay1.png
+/Overlays/SFC/overlay2.png
+/Overlays/SFC/overlay3.png
+/Overlays/SFC/overlay4.png
+/Overlays/SFC/overlay5.png
+```
+
+When in game you can go to options->frontend and there will be an overlay setting to choose between overlay 1 to 5 or none.
+
 # Adding Emulator Icons
 
 Similarly, create .media under the appropriate folders to create icons for Emulator, Collection, Tools and other menu items.
